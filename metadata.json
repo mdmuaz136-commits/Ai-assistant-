@@ -1,0 +1,6 @@
+{
+  "name": "Newton",
+  "description": "বাংলা ও ইংরেজি ভাষায় স্মার্ট ও বন্ধুত্বপূর্ণ পার্সোনাল এআই অ্যাসিস্ট্যান্ট Newton",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
